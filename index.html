@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kodek.ca</title>
+    <link rel="stylesheet" href="bootstrap.min.css"/>
+    <script src="homepage.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name=robots content="noindex,nofollow"/>
+</head>
+
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-primary border-bottom sticky-top border-bottom border-secondary border-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-white" href="/">Kodek.ca</a>
+        <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse " id="navbarNav">
+            <ul class="navbar-nav ms-auto text-white">
+                <li class="nav-item"><a class="nav-link text-white" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="container my-5 ">
+    <div class="border border-3 border-secondary rounded-5 p-4 bg-primary text-center shadow-lg">
+        <h1 class="fw-bold display-5 text-white"><strong>Kane Willick</strong></h1>
+        <p class="lead mt-3 text-white">Developer - Hardware Specialist - Information Technologist</p>
+        <a href="#projects" class="btn btn-primary btn-lg mt-3">View My Work</a>
+        <a href="Resume.docx" download class="btn btn-outline-light btn-lg mt-3 ms-2">Download Resume</a>
+    </div>
+    <div id="projects"></div>
+</section>
+
+<section   class="container my-5 pt-lg-5">
+    <div class="border border-3 border-secondary rounded-5 p-4 bg-primary shadow-lg">
+        <h2 class="text-center mb-4 text-white">Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow-lg h-100">
+                    <div class="p-3">
+                        <img src="/imagehostingsite.png" class="card-img-top rounded rounded-3 shadow-lg" alt="Project preview" />
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Image Hosting Website</h5>
+                        <p class="card-text">A website build from the ground up by me and a colleague, used to post and host images online.
+                            Some features include: Logging in with google, Account management, and Administrator filter
+                            <br/>
+                            <br/>
+                            This project taught me lots about the semantics of web development, and the usage of controllers for API/Database translation
+                        </p>
+                        <a href="https://github.com/BTELNYY/image-site" class="btn btn-outline-secondary btn-sm">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg h-100">
+                    <div class="p-3">
+                        <img src="/pldflyers.png" class="card-img-top rounded rounded-3 shadow-lg" alt="Project preview" />
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">Prestige Lock & Door Flyer Processor</h5>
+                        <p class="card-text">This was an application built for <a href="https://www.prestigelock.ca/">Prestige Lock And Door</a> in saskatoon.
+                            this application uses AI to automatically scan flyers for sales information that our client can benefit from.
+                            All code is copyright of Prestige Lock And Door
+                            <br/>
+                            <br/>
+                            To develop this application, the team and I needed to learn lots about the flow of data, as well as how to track
+                            said data properly, which was a difficult but enriching experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg h-100">
+                    <div class="p-3">
+                        <img src="/thiswebsite.png" class="card-img-top rounded rounded-3 shadow-lg" alt="Project preview" />
+                    </div>
+
+                    <div class="card-body">
+                        <h5 class="card-title">This Website!</h5>
+                        <p class="card-text">This website is completely coded, and hosted by yours truly!
+                            What you are currently viewing is being hosted on my own personal Ubuntu 24 LTS server!
+                            <br/>
+                            <br/>
+                            Hosting this website taught me lots about the networking/deployment aspects of web-hosting/web-development, as most other
+                            projects have primarily developed in localhost, and never were deployed (by me).
+                        </p>
+                        <a href="https://github.com/Pelkot/Portfolio" class="btn btn-outline-secondary btn-sm">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div id="about"></div>
+</section>
+
+<section  class="container my-5 pt-lg-5 ">
+    <div class="border border-3 border-secondary rounded-5 p-4 bg-primary text-white shadow-lg">
+        <h2 class="text-center mb-4">About Me</h2>
+
+        <div class="row align-items-center">
+            <div class="col-md-4 mb-3 mb-md-0 ">
+                <img
+                        src="/myself.png"
+                        class="img-fluid rounded-5 shadow-lg border-white border border-3"
+                        alt="Headshot"
+                />
+            </div>
+
+            <div class="col-md-8">
+                <p>
+                    Hello! I'm a computer science student who is
+                    currently enrolled in the Computer Systems Technology
+                    course at saskatchewan polytechnic.
+                    <br/>
+                    <br/>
+                    I have always been interested in computers and coding since
+                    a young age, and have decided to make a career out of it
+                    <br/>
+                    <br/>
+                    I am looking to be your next Web developer, IT helpdesk,
+                    Systems administrator, or whatever your computer needs call for!
+                </p>
+
+                <div class="row justify-content-around">
+                    <div class="col-md-5 border-white border border-1 shadow p-3 rounded-3 mt-3">
+                        <h5 class="">Skills:</h5>
+                        <ul>
+                            <li>Bootstrap, React, Node.js</li>
+                            <li>IT / Helpdesk</li>
+                            <li>Computer Hardware</li>
+                            <li>Data Management</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-5 border-white border border-1 shadow p-3 rounded-3 mt-3">
+                        <h5 class="">Interests:</h5>
+                        <ul>
+                            <li>Cars and Maintenance</li>
+                            <li>Watchmaking / Horology</li>
+                            <li>Formula 1 / Racing</li>
+                            <li>Music / Guitar</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="contact"></div>
+</section>
+
+<!-- CONTACT -->
+<section  class="container text-white ">
+    <div class="border border-3 border-secondary rounded-5 p-3 bg-primary text-center shadow-lg">
+        <h2 class="mb-3">Contact</h2>
+        <p>If you'd like to reach out, feel free to...</p>
+        <p>
+            <a href="mailto:kage2t@gmail.com" class="fw-bold text-secondary">
+                Email Me Here
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer class="bg-primary border-top py-3 text-center mt-5 text-secondary">
+    <p class="mb-0">&copy; 2025 Kane Willick — All Rights Reserved</p>
+    <p class="mb-0">Last updated — Dec 2025</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
